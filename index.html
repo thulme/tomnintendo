@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tom Hulme | THULME.com</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Syne:wght@600;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-color: #050505;
+            --text-main: #f0f0f0;
+            --text-muted: #888888;
+            --accent: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, .nav-logo {
+            font-family: 'Syne', sans-serif;
+            text-transform: uppercase;
+        }
+
+        a {
+            color: var(--text-main);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: var(--text-muted);
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 2rem 4rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+            background: rgba(5, 5, 5, 0.8);
+            backdrop-filter: blur(10px);
+        }
+
+        .nav-logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 0 10vw;
+            position: relative;
+        }
+
+        .hero h1 {
+            font-size: clamp(4rem, 10vw, 10rem);
+            line-height: 1;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 600px;
+        }
+
+        /* Content Sections */
+        section {
+            padding: 15vh 10vw;
+            position: relative;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .section-header {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 5rem;
+        }
+
+        .section-number {
+            font-family: 'Syne', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-right: 2rem;
+            color: var(--text-muted);
+        }
+
+        .section-title {
+            font-size: 3rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+        }
+
+        .section-desc {
+            margin-top: 1rem;
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            max-width: 500px;
+        }
+
+        /* Article Grid */
+        .article-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 3rem;
+        }
+
+        .article-card {
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+            padding-bottom: 2rem;
+            transition: transform 0.3s ease;
+        }
+
+        .article-card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Placeholder for images - Replace src with your actual image URLs */
+        .article-img {
+            width: 100%;
+            height: 200px;
+            background-color: #1a1a1a;
+            object-fit: cover;
+            margin-bottom: 1.5rem;
+            filter: grayscale(100%);
+            transition: filter 0.5s ease;
+        }
+
+        .article-card:hover .article-img {
+            filter: grayscale(0%);
+        }
+
+        .article-title {
+            font-size: 1.5rem;
+            font-family: 'Syne', sans-serif;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Footer */
+        footer {
+            padding: 5vh 10vw;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        @media (max-width: 768px) {
+            nav { padding: 1.5rem; }
+            .nav-links { display: none; /* Add mobile menu logic here later */ }
+            section { padding: 10vh 5vw; }
+            .section-header { flex-direction: column; }
+            .section-number { margin-bottom: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-logo">THULME.COM</div>
+        <div class="nav-links">
+            <a href="#investing">Investing</a>
+            <a href="#open-design">Open Design</a>
+            <a href="#startup-tools">Startup Tools</a>
+            <a href="#weiji">危机 wēijī</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>THULME</h1>
+        <p>Thoughts on technology, investing, startups, and open design. Emphasising stuff I've seen work.</p>
+    </header>
+
+    <section id="investing">
+        <div class="section-header">
+            <div class="section-number">01.</div>
+            <div>
+                <h2 class="section-title">INVESTING</h2>
+                <p class="section-desc">Thoughts from tech investing.</p>
+            </div>
+        </div>
+        <div class="article-grid">
+            <a href="#" class="article-card">
+                <img src="/api/placeholder/400/200" alt="Lemonade from Lemons" class="article-img">
+                <h3 class="article-title">Lemonade from Lemons</h3>
+            </a>
+            <a href="#" class="article-card">
+                <img src="/api/placeholder/400/200" alt="Don't be the Pike" class="article-img">
+                <h3 class="article-title">Don't be the Pike</h3>
+            </a>
+            <a href="#" class="article-card">
+                <img src="/api/placeholder/400/200" alt="The Capitalist's Dilemma" class="article-img">
+                <h3 class="article-title">The Capitalist's Dilemma with Clay Christensen</h3>
+            </a>
+            <a href="#" class="article-card">
+                <img src="/api/placeholder/400/200" alt="Serendipity Favours The Connected" class="article-img">
+                <h3 class="article-title">Serendipity Favours The Connected (from Wired)</h3>
+            </a>
+        </div>
+    </section>
+
+    <section id="open-design">
+        <div class="section-header">
+            <div class="section-number">02.</div>
+            <div>
+                <h2 class="section-title">OPEN DESIGN</h2>
+                <p class="section-desc">Thoughts on open design, based on experience w. OpenIDEO & OIEngine.</p>
+            </div>
+        </div>
+        <div class="article-grid">
+            <a href="#" class="article-card">
+                <img src="/api/placeholder/400/200" alt="AI, automation and genomics" class="article-img">
+                <h3 class="article-title">What should we be teaching our kids given the rise in AI, automation and genomics?</h3>
+            </a>
+            <a href="#" class="article-card">
+                <img src="/api/placeholder/400/200" alt="What can we learn from shortcuts?" class="article-img">
+                <h3 class="article-title">'What can we learn from shortcuts?' – my TED talk from TED2016</h3>
+            </a>
+            <a href="#" class="article-card">
+                <img src="/api/placeholder/400/200" alt="Technology & Design" class="article-img">
+                <h3 class="article-title">Technology & Design – Design Indaba talk</h3>
+            </a>
+            <a href="#" class="article-card">
+                <img src="/api/placeholder/400/200" alt="Design for Multiple Motivations" class="article-img">
+                <h3 class="article-title">Tip 2: Design for Multiple Motivations (from HuffPo)</h3>
+            </a>
+        </div>
+    </section>
+
+    <section id="startup-tools">
+        <div class="section-header">
+            <div class="section-number">03.</div>
+            <div>
+                <h2 class="section-title">STARTUP TOOLS</h2>
+                <p class="section-desc">Thoughts on startups and investing - emphasising stuff I've seen work :)</p>
+            </div>
+        </div>
+        <div class="article-grid">
+            <a href="#" class="article-card">
+                <img src="/api/placeholder/400/200" alt="Techstars & IDEO Workshop materials" class="article-img">
+                <h3 class="article-title">Techstars & IDEO Workshop materials</h3>
+            </a>
+            <a href="#" class="article-card">
+                <img src="/api/placeholder/400/200" alt="Crowdsourced Startup Tools" class="article-img">
+                <h3 class="article-title">Crowdsourced Startup Tools</h3>
+            </a>
+            <a href="#" class="article-card">
+                <img src="/api/placeholder/400/200" alt="Launch to Learn" class="article-img">
+                <h3 class="article-title">Launch to Learn (for HBR)</h3>
+            </a>
+            <a href="#" class="article-card">
+                <img src="/api/placeholder/400/200" alt="Open your product to unlock its full potential" class="article-img">
+                <h3 class="article-title">Open your product to unlock its full potential (from Wired)</h3>
+            </a>
+        </div>
+    </section>
+
+    <section id="weiji">
+        <div class="section-header">
+            <div class="section-number">04.</div>
+            <div>
+                <h2 class="section-title">危机 WĒIJĪ</h2>
+                <p class="section-desc">(noun) crisis – comprising the symbols 危 wēi (danger) and 机 jī (opportunity)</p>
+            </div>
+        </div>
+        <div class="article-grid">
+            <a href="#" class="article-card">
+                <h3 class="article-title">81) Flickr – retain passion through hiring</h3>
+            </a>
+            <a href="#" class="article-card">
+                <h3 class="article-title">80) IDEO – use waste for good</h3>
+            </a>
+            <a href="#" class="article-card">
+                <h3 class="article-title">79) Amazon – work backwards from the customer need</h3>
+            </a>
+            <a href="#" class="article-card">
+                <h3 class="article-title">78) AirBnB – support users where they congregate</h3>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="nav-logo">THULME</div>
+        <div>&copy; 2026 Tom Hulme</div>
+    </footer>
+
+</body>
+</html>
